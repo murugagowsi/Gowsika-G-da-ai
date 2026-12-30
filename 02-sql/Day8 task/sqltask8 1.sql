@@ -1,0 +1,7 @@
+USE paywave;
+
+SHOW CREATE TABLE merchants;
+SHOW CREATE TABLE campaigns;
+SHOW CREATE TABLE users;
+SHOW CREATE TABLE transactions;
+SHOW CREATE TABLE refunds;
